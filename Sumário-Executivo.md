@@ -1,4 +1,4 @@
-Introdução
+# Introdução
 
 ***
 No mundo criativo do design empresarial, a eficácia do gerenciamento desempenha um papel fundamental para alcançar o sucesso. As empresas de design não apenas enfrentam a tarefa desafiadora de traduzir ideias em soluções visuais impactantes, mas também precisam navegar por fluxos de trabalho complexos, colaboração multidisciplinar e prazos muitas vezes apertados. Nesse contexto, um Sistema de Gerenciamento para Empresas de Design surge como uma ferramenta essencial para otimizar processos, fomentar a criatividade e entregar resultados excepcionais aos clientes.
@@ -7,3 +7,15 @@ Um Sistema de Gerenciamento para Empresas de Design não se trata apenas de orga
 
 Neste projeto, abordaremos a gestão em empresas de design e desenvolveremos um Sistema de Gerenciamento adaptado às suas necessidades únicas. Combinando criatividade e tecnologia, nosso objetivo é criar soluções inovadoras que melhorem as entregas de design e impulsionem o sucesso contínuo nessa área.
 
+# Objetivos
+
+O desenvolvimento do projeto tem como principais objetivos:
+
+### Eficiência no Acompanhamento de Projetos: Permitir que a empresa acompanhe o progresso de cada projeto de forma eficiente. Isso inclui a visualização das tarefas atribuídas, seus status, prazos e responsáveis. Através dessa funcionalidade, a empresa poderá identificar gargalos, alocar recursos de maneira eficaz e garantir que os projetos sejam concluídos dentro do prazo.
+
+### Melhoria na Alocação de Equipes e Recursos: facilitar a alocação de equipes e recursos para os projetos. Isso envolve a habilidade de escolher as equipes mais adequadas com base nas suas especialidades, otimizar a distribuição de tarefas entre os membros da equipe e gerenciar os recursos necessários para cada projeto, como materiais e equipamentos.
+
+
+### Atendimento Personalizado aos Clientes: Um atendimento mais personalizado aos clientes, mantendo um registro detalhado de seus históricos, preferências e projetos anteriores. Isso permitirá que a empresa ofereça soluções de design mais alinhadas com as necessidades individuais de cada cliente, fortalecendo os relacionamentos comerciais.
+
+### Controle Financeiro e Análise de Rentabilidade: Acompanhar os aspectos financeiros da empresa. Isso inclui a geração de relatórios financeiros, a análise de lucros e despesas, e o cálculo da margem de lucro para projetos individuais. Essas informações ajudarão a empresa a manter um equilíbrio saudável entre custos e receitas.
